@@ -1,14 +1,27 @@
 # Credit Risk
 
+**Live demo:** https://ataturhan21.github.io/Credit-Risk/ (a recorded run)
+
+Each claim and its proof: [What is proven](docs/what-is-proven.md).
+
 Survey-based regression of the `mean_risk` target. The repository contains the original exploratory [notebook](Credit%20Risk%20Regression.ipynb) and a small, reproducible [baseline](credit_risk.py).
 
 ## Contents
 
+- [Start with 1 command](#start-with-1-command)
 - [Run the baseline](#run-the-baseline)
 - [Original notebook](#original-notebook)
 - [Saved notebook results](#saved-notebook-results)
 - [Focused checks](#focused-checks)
 - [Copyright](#copyright)
+
+## Start with 1 command
+
+```bash
+./start.sh
+```
+
+On a fresh clone this runs the baseline on a made-up survey of 2,000 rows, because the real one is private. It needs [uv](https://docs.astral.sh/uv/getting-started/installation/), which fetches Python and the 3 libraries.
 
 ## Run the baseline
 
